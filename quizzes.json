@@ -644,5 +644,12 @@
     "code": "RH-GK092",
     "description": "25 Images. Each picture is a rebus clue representing the title of a TV show. Can you work out the programme from the images?",
     "file": "quizzes/Rebus_TV_Shows_Quiz.pdf"
+  },
+  {
+    "id": "Q0093",
+    "title": "Yorkshire",
+    "code": "RH-GK093",
+    "description": "30 Images. Each picture is a Famous Person. Bonus question optional, they are all from Yorkshire.",
+    "file": "quizzes/Yorkshire.pdf"
   }
 ]
