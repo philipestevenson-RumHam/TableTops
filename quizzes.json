@@ -651,5 +651,12 @@
     "code": "RH-GK093",
     "description": "30 Images. Each picture is a Famous Person. Bonus question optional, they are all from Yorkshire.",
     "file": "quizzes/Yorkshire.pdf"
+  },
+  {
+    "id": "Q0094",
+    "title": "Lancashire",
+    "code": "RH-GK093",
+    "description": "30 Images. Each picture is a Famous Person. Bonus question optional, they are all from Lancashire.",
+    "file": "quizzes/Lancashire.pdf"
   }
 ]
