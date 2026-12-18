@@ -655,8 +655,15 @@
   {
     "id": "Q0094",
     "title": "Lancashire",
-    "code": "RH-GK093",
+    "code": "RH-GK094",
     "description": "30 Images. Each picture is a Famous Person. Bonus question optional, they are all from Lancashire.",
     "file": "quizzes/Lancashire.pdf"
+  },
+  {
+    "id": "Q0095",
+    "title": "Answer Smash 01",
+    "code": "RH-GK095",
+    "description": "25 Images. Country then Celebrity i.e England and Andy Murray would be Englandy Murray",
+    "file": "quizzes/Answer_Smash_Quiz.pdf"
   }
 ]
